@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\knguy\\repos\\TaskScheduler\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21B55342-71A0-4F66-9F81-2D68DF58F20D}|TaskScheduler\\TaskScheduler.csproj|c:\\users\\knguy\\repos\\taskscheduler\\taskscheduler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21B55342-71A0-4F66-9F81-2D68DF58F20D}|TaskScheduler\\TaskScheduler.csproj|solutionrelative:taskscheduler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21B55342-71A0-4F66-9F81-2D68DF58F20D}|TaskScheduler\\TaskScheduler.csproj|c:\\users\\knguy\\repos\\taskscheduler\\taskscheduler\\taskscheduler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{21B55342-71A0-4F66-9F81-2D68DF58F20D}|TaskScheduler\\TaskScheduler.csproj|solutionrelative:taskscheduler\\taskscheduler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskScheduler",
+              "DocumentMoniker": "C:\\Users\\knguy\\repos\\TaskScheduler\\TaskScheduler\\TaskScheduler.csproj",
+              "RelativeDocumentMoniker": "TaskScheduler\\TaskScheduler.csproj",
+              "ToolTip": "C:\\Users\\knguy\\repos\\TaskScheduler\\TaskScheduler\\TaskScheduler.csproj",
+              "RelativeToolTip": "TaskScheduler\\TaskScheduler.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T01:55:08.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\knguy\\repos\\TaskScheduler\\TaskScheduler\\Program.cs",
+              "RelativeDocumentMoniker": "TaskScheduler\\Program.cs",
+              "ToolTip": "C:\\Users\\knguy\\repos\\TaskScheduler\\TaskScheduler\\Program.cs",
+              "RelativeToolTip": "TaskScheduler\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:43:26.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

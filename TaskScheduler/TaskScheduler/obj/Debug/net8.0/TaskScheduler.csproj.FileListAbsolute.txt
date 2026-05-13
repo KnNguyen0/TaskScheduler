@@ -1,0 +1,14 @@
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.AssemblyInfoInputs.cache
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.AssemblyInfo.cs
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.csproj.CoreCompileInputs.cache
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\bin\Debug\net8.0\TaskScheduler.exe
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\bin\Debug\net8.0\TaskScheduler.deps.json
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\bin\Debug\net8.0\TaskScheduler.runtimeconfig.json
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\bin\Debug\net8.0\TaskScheduler.dll
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\bin\Debug\net8.0\TaskScheduler.pdb
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.dll
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\refint\TaskScheduler.dll
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.pdb
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\TaskScheduler.genruntimeconfig.cache
+C:\Users\knguy\repos\TaskScheduler\TaskScheduler\obj\Debug\net8.0\ref\TaskScheduler.dll
